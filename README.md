@@ -57,3 +57,13 @@ python app.py
 ```
 
 > Startup flow: Settings → Login → Main UI
+
+---
+
+## ⬇️ دانلود نسخه اجرایی ویندوز (بدون نصب)
+
+فایل EXE آماده را از [بخش Releases](https://github.com/MeysamTofiq/windows-task-alarm/releases/latest) دانلود کنید — بدون نیاز به نصب پایتون یا هیچ پیش‌نیازی.
+
+## ⬇️ Download the ready-to-run EXE
+
+Grab the standalone Windows executable from [Releases](https://github.com/MeysamTofiq/windows-task-alarm/releases/latest) — no Python installation required.
